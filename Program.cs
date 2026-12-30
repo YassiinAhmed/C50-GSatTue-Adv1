@@ -36,22 +36,33 @@ namespace ADV01Task
             #region Q4
             // What is a generic method? Write Swap<T> method.
             // Answer: A generic method is a method that is defined with type parameters,
-            // allowing it to operate on different data types while providing type safety.
-            int x =10 , y = 20;
-            Console.WriteLine($"Before Swap : {x}, {y}"); 
-            Swap<int>(ref x, ref y);
-            Console.WriteLine($"After Swap : {x}, {y}");    
+            //// allowing it to operate on different data types while providing type safety.
+            //int x =10 , y = 20;
+            //Console.WriteLine($"Before Swap : {x}, {y}"); 
+            //Swap<int>(ref x, ref y);
+            //Console.WriteLine($"After Swap : {x}, {y}");    
+            #endregion
+            #region Q5
+            //Write a generic method FindMax < T > that finds maximum value.
+            Console.WriteLine(FindMax<int>(10, 20));
             #endregion
         }
         #region Q4 Method
         //Write Swap<T> method.
-        public static void Swap<T>(ref T x, ref T y)
+        //public static void Swap<T>(ref T x, ref T y)
+        //{
+        //    (x, y) = (y, x);
+
+        //}
+
+
+        #endregion
+        #region Q5 Method
+        //Write a generic method FindMax<T> that finds maximum value.
+        public static T FindMax<T>(T x, T y) where T : IComparable<T>
         {
-            (x, y) = (y, x);
-
+            return x.CompareTo(y) > 0 ? x : y;
         }
-
-
         #endregion
     }
 }
