@@ -44,7 +44,11 @@ namespace ADV01Task
             #endregion
             #region Q5
             //Write a generic method FindMax < T > that finds maximum value.
-            Console.WriteLine(FindMax<int>(10, 20));
+            //Console.WriteLine(FindMax<int>(10, 20));
+            #endregion
+            #region Q6
+            // What is a generic interface? Write IRepository<T>.
+            // Answer: A generic interface is an interface that is defined with type parameters.
             #endregion
         }
         #region Q4 Method
@@ -59,10 +63,10 @@ namespace ADV01Task
         #endregion
         #region Q5 Method
         //Write a generic method FindMax<T> that finds maximum value.
-        public static T FindMax<T>(T x, T y) where T : IComparable<T>
-        {
-            return x.CompareTo(y) > 0 ? x : y;
-        }
+        //public static T FindMax<T>(T x, T y) where T : IComparable<T>
+        //{
+        //    return x.CompareTo(y) > 0 ? x : y;
+        //}
         #endregion
     }
 }
