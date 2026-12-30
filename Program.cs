@@ -1,4 +1,5 @@
 ﻿using System.Security.Cryptography.X509Certificates;
+using ADV01Task.Classes;
 using ADV01Task.Generic_Class;
 
 namespace ADV01Task
@@ -63,6 +64,23 @@ namespace ADV01Task
             //What is the 'new()' constraint? Write an example.
             // Answer: The 'new()' constraint is a generic type constraint that restricts the type parameter
             // to types that have a public parameterless constructor.
+            #endregion
+            #region Q10
+            //What is the interface constraint? Write an example
+            // Answer: The interface constraint is a generic type constraint that restricts the type parameter
+            // to types that implement a specific interface.
+
+            Printing<Student> printing = new Printing<Student>();
+            Student s = new Student() { 
+                Name = "Yassin", 
+                Age = 20
+            };
+
+            printing.Print(s);
+
+            #endregion
+            #region Q11
+            //
             #endregion
         }
         #region Q4 Method
