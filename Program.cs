@@ -55,6 +55,10 @@ namespace ADV01Task
             // Answer: The 'struct' constraint is a generic type constraint that restricts the type parameter to value types (structs).
 
             #endregion
+            #region Q8
+            //What is the 'class' constraint? Write an example.
+            // Answer: The 'class' constraint is a generic type constraint that restricts the type parameter to reference types (classes).
+            #endregion
         }
         #region Q4 Method
         //Write Swap<T> method.
