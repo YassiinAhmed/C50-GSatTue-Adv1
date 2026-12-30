@@ -1,4 +1,6 @@
-﻿namespace ADV01Task
+﻿using ADV01Task.Generic_Class;
+
+namespace ADV01Task
 {
     internal class Program
     {
@@ -17,6 +19,10 @@
             //Write a generic class Container<T> with Add and Get
             //methods.
 
+            Container<int> intContainer = new Container<int>();
+            intContainer.Add(55);
+            int retrievedInt = intContainer.Get();
+            Console.WriteLine(retrievedInt);
 
             #endregion
         }
