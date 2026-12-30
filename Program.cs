@@ -50,6 +50,11 @@ namespace ADV01Task
             // What is a generic interface? Write IRepository<T>.
             // Answer: A generic interface is an interface that is defined with type parameters.
             #endregion
+            #region Q7
+            //What is the 'struct' constraint? Write an example.
+            // Answer: The 'struct' constraint is a generic type constraint that restricts the type parameter to value types (structs).
+
+            #endregion
         }
         #region Q4 Method
         //Write Swap<T> method.

@@ -5,9 +5,9 @@ using System.Text;
 namespace ADV01Task.Generic_Interfaces
 {
     #region Q6
-    internal interface IRepository<T>
-    {
+    //internal interface IRepository<T>
+    //{
 
-    }
+    //}
     #endregion
 }
