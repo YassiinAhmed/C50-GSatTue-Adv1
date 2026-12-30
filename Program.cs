@@ -70,17 +70,21 @@ namespace ADV01Task
             // Answer: The interface constraint is a generic type constraint that restricts the type parameter
             // to types that implement a specific interface.
 
-            Printing<Student> printing = new Printing<Student>();
-            Student s = new Student() { 
-                Name = "Yassin", 
-                Age = 20
-            };
+            //Printing<Student> printing = new Printing<Student>();
+            //Student s = new Student() { 
+            //    Name = "Yassin", 
+            //    Age = 20
+            //};
 
-            printing.Print(s);
+            //printing.Print(s);
 
             #endregion
             #region Q11
-            //
+            //What is the base class constraint? Write an example.
+            // Answer: The base class constraint is a generic type constraint that restricts the type parameter.
+            Tst<Dog> tst = new Tst<Dog>();
+            Dog dog = new Dog();
+            tst.Display(dog);
             #endregion
         }
         #region Q4 Method
