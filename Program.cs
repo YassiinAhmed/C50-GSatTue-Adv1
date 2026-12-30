@@ -19,11 +19,18 @@ namespace ADV01Task
             //Write a generic class Container<T> with Add and Get
             //methods.
 
-            Container<int> intContainer = new Container<int>();
-            intContainer.Add(55);
-            int retrievedInt = intContainer.Get();
-            Console.WriteLine(retrievedInt);
+            //Container<int> intContainer = new Container<int>();
+            //intContainer.Add(55);
+            //int retrievedInt = intContainer.Get();
+            //Console.WriteLine(retrievedInt);
 
+            #endregion
+            #region Q3
+            // What are multiple type parameters? Write Pair<TKey,TValue >
+            // Answer: Multiple type parameters allow a generic class or method to accept more than one type argument.
+            // This enables the creation of classes or methods that can work with multiple types simultaneously.
+            Pair<string, string> pair = new Pair<string, string>("Name", "Yassin");
+            Console.WriteLine($"Key: {pair.Key}, Value: {pair.Value}");
             #endregion
         }
     }
