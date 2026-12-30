@@ -1,4 +1,5 @@
-﻿using ADV01Task.Generic_Class;
+﻿using System.Security.Cryptography.X509Certificates;
+using ADV01Task.Generic_Class;
 
 namespace ADV01Task
 {
@@ -29,9 +30,28 @@ namespace ADV01Task
             // What are multiple type parameters? Write Pair<TKey,TValue >
             // Answer: Multiple type parameters allow a generic class or method to accept more than one type argument.
             // This enables the creation of classes or methods that can work with multiple types simultaneously.
-            Pair<string, string> pair = new Pair<string, string>("Name", "Yassin");
-            Console.WriteLine($"Key: {pair.Key}, Value: {pair.Value}");
+            //Pair<string, string> pair = new Pair<string, string>("Name", "Yassin");
+            //Console.WriteLine($"Key: {pair.Key}, Value: {pair.Value}");
+            #endregion
+            #region Q4
+            // What is a generic method? Write Swap<T> method.
+            // Answer: A generic method is a method that is defined with type parameters,
+            // allowing it to operate on different data types while providing type safety.
+            int x =10 , y = 20;
+            Console.WriteLine($"Before Swap : {x}, {y}"); 
+            Swap<int>(ref x, ref y);
+            Console.WriteLine($"After Swap : {x}, {y}");    
             #endregion
         }
+        #region Q4 Method
+        //Write Swap<T> method.
+        public static void Swap<T>(ref T x, ref T y)
+        {
+            (x, y) = (y, x);
+
+        }
+
+
+        #endregion
     }
 }
