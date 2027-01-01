@@ -95,6 +95,15 @@ namespace ADV01Task
             //What does the 'default' keyword do in generics?
             // Answer: The 'default' keyword in generics is used to obtain the default value of a type parameter.
             #endregion
+            #region Q14
+            //Q14: Write a SafeList<T> that returns default when the index is
+            //invalid.
+            SafeList<int> list = new SafeList<int>();
+            list.Add(10);
+            Console.WriteLine(list.Get(0));  // 10
+            Console.WriteLine(list.Get(5));  // 0
+
+            #endregion
         }
         #region Q4 Method
         //Write Swap<T> method.
