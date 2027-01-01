@@ -107,14 +107,19 @@ namespace ADV01Task
             #region Q18
             //How do static members work in generic types?
             // Answer: Static members in generic types are shared among all instances of the same closed constructed type.
-            Generic_Class.Counter<int>.Count++;
-            Generic_Class.Counter<int>.Count++;
-            Generic_Class.Counter<string>.Count++;
+            //Generic_Class.Counter<int>.Count++;
+            //Generic_Class.Counter<int>.Count++;
+            //Generic_Class.Counter<string>.Count++;
 
-            Console.WriteLine(Generic_Class.Counter<int>.Count);     // 2
-            Console.WriteLine(Generic_Class.Counter<string>.Count);  // 1 
+            //Console.WriteLine(Generic_Class.Counter<int>.Count);     // 2
+            //Console.WriteLine(Generic_Class.Counter<string>.Count);  // 1 
 
             //  انا مش فاهم يا هندسه الجزء ده بس دوست( CTRL + . ) جابلي الحل ده   
+            #endregion
+
+            #region Q19
+            //How can you inherit from a generic class?
+            // Answer: You can inherit from a generic class by specifying the type argument(s) when defining the derived class.
             #endregion
         }
         #region Q4 Method
