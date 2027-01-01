@@ -91,6 +91,10 @@ namespace ADV01Task
             // Answer: Multiple constraints can be applied to a generic type parameter by separating them with commas.
 
             #endregion
+            #region Q13
+            //What does the 'default' keyword do in generics?
+            // Answer: The 'default' keyword in generics is used to obtain the default value of a type parameter.
+            #endregion
         }
         #region Q4 Method
         //Write Swap<T> method.
