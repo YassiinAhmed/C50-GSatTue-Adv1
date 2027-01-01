@@ -1,7 +1,7 @@
-﻿using System.Security.Cryptography.X509Certificates;
+﻿using System.Diagnostics.Metrics;
+using System.Security.Cryptography.X509Certificates;
 using ADV01Task.Classes;
 using ADV01Task.Generic_Class;
-
 namespace ADV01Task
 {
     internal class Program
@@ -98,11 +98,23 @@ namespace ADV01Task
             #region Q14
             //Q14: Write a SafeList<T> that returns default when the index is
             //invalid.
-            SafeList<int> list = new SafeList<int>();
-            list.Add(10);
-            Console.WriteLine(list.Get(0));  // 10
-            Console.WriteLine(list.Get(5));  // 0
+            //SafeList<int> list = new SafeList<int>();
+            //list.Add(10);
+            //Console.WriteLine(list.Get(0));  // 10
+            //Console.WriteLine(list.Get(5));  // 0
 
+            #endregion
+            #region Q18
+            //How do static members work in generic types?
+            // Answer: Static members in generic types are shared among all instances of the same closed constructed type.
+            Generic_Class.Counter<int>.Count++;
+            Generic_Class.Counter<int>.Count++;
+            Generic_Class.Counter<string>.Count++;
+
+            Console.WriteLine(Generic_Class.Counter<int>.Count);     // 2
+            Console.WriteLine(Generic_Class.Counter<string>.Count);  // 1 
+
+            //  انا مش فاهم يا هندسه الجزء ده بس دوست( CTRL + . ) جابلي الحل ده   
             #endregion
         }
         #region Q4 Method

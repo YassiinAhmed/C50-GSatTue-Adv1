@@ -4,21 +4,24 @@ using System.Text;
 
 namespace ADV01Task.Generic_Class
 {
-    public class SafeList<T>
-    {
-        private List<T> items = new List<T>();
+    #region Q14
 
-        public void Add(T item)
-        {
-            items.Add(item);
-        }
+    //public class SafeList<T>
+    //{
+    //    private List<T> items = new List<T>();
 
-        public T Get(int index)
-        {
-            if (index < 0 || index >= items.Count)
-                return default(T);
+    //    public void Add(T item)
+    //    {
+    //        items.Add(item);
+    //    }
 
-            return items[index];
-        }
-    } 
+    //    public T Get(int index)
+    //    {
+    //        if (index < 0 || index >= items.Count)
+    //            return default(T);
+
+    //        return items[index];
+    //    }
+    //} 
+    #endregion
 }
