@@ -1,4 +1,5 @@
-﻿using System.Diagnostics.Metrics;
+﻿using System.ComponentModel;
+using System.Diagnostics.Metrics;
 using System.Security.Cryptography.X509Certificates;
 using ADV01Task.Classes;
 using ADV01Task.Generic_Class;
@@ -116,10 +117,17 @@ namespace ADV01Task
 
             //  انا مش فاهم يا هندسه الجزء ده بس دوست( CTRL + . ) جابلي الحل ده   
             #endregion
-
             #region Q19
             //How can you inherit from a generic class?
             // Answer: You can inherit from a generic class by specifying the type argument(s) when defining the derived class.
+            #endregion
+            #region Q20
+            // Complete Exercise - Create a generic Cache<TKey,TValue > with Add, Get, Remove, Contains, and expiration support.
+            Cache<string, string> cache = new Cache<string, string>();
+            cache.Add("name", "Ali", 60);   
+            Console.WriteLine(cache.Get("name"));       // Ali
+            cache.Remove("name");
+            Console.WriteLine(cache.Contains("name"));  // False
             #endregion
         }
         #region Q4 Method

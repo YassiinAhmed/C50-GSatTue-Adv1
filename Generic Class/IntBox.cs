@@ -6,9 +6,9 @@ namespace ADV01Task.Generic_Class
 {
     #region Q19
 
-    internal class IntBox : Box<int>
-    {
-    }
+    //internal class IntBox : Box<int>
+    //{
+    //}
 
     #endregion
 }
