@@ -81,10 +81,15 @@ namespace ADV01Task
             #endregion
             #region Q11
             //What is the base class constraint? Write an example.
-            // Answer: The base class constraint is a generic type constraint that restricts the type parameter.
-            Tst<Dog> tst = new Tst<Dog>();
-            Dog dog = new Dog();
-            tst.Display(dog);
+            //// Answer: The base class constraint is a generic type constraint that restricts the type parameter.
+            //Tst<Dog> tst = new Tst<Dog>();
+            //Dog dog = new Dog();
+            //tst.Display(dog);
+            #endregion
+            #region Q12
+            //How do you apply multiple constraints? Write an example.
+            // Answer: Multiple constraints can be applied to a generic type parameter by separating them with commas.
+
             #endregion
         }
         #region Q4 Method
